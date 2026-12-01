@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Japan Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🛒 Japan Shop</h1>
+    <nav>Home　 Products　 About</nav>
+</header>
+
+<main>
+    <h2>Product Management System</h2>
+
+    <div id="message"></div>
+
+    <section class="container">
+        <div class="form-box">
+            <h2 id="formTitle">Add New Product</h2>
+
+            <input type="hidden" id="productId">
+
+            <label>Product Name</label>
+            <input type="text" id="name" placeholder="Product Name">
+
+            <label>Price (¥)</label>
+            <input type="number" id="price" placeholder="Price">
+
+            <label>Description</label>
+            <textarea id="description"></textarea>
+
+            <label>Image URL</label>
+            <input type="text" id="imageUrl" placeholder="Image URL">
+
+            <button onclick="saveProduct()">Save Product</button>
+            <button id="cancel" onclick="resetForm()" hidden>Cancel</button>
+        </div>
+
+        <div class="list-box">
+            <h2>Product List</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Price</th>
+                        <th>Description</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="productList"></tbody>
+            </table>
+        </div>
+    </section>
+</main>
+
+<script src="javascript.js"></script>
+</body>
+</html>
